@@ -1,0 +1,47 @@
+# Директории с артефактами сборки
+build/
+cmake-build*/
+bin/
+lib/
+_result
+out/
+
+# Артефакты компиляции (объектные файлы, библиотеки, исполняемые файлы, логи)
+*.obj
+*.o
+*.lib
+*.dll
+*.a
+*.so
+*.exe
+*.d
+*.pdb
+*.ilk
+*.log
+
+# Файлы, которые CMake генерирует при сборке "в исходниках" (если cmake запустили не из build/)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+Testing/
+CMakeUserPresets.json
+compile_commands.json
+
+# Дампы памяти после аварийного завершения программы
+core
+core.[0-9]*
+vgcore.*
+
+# IDE-специфичные данные
+.vscode/
+.vs/
+.idea/
+.cache/
+
+# Временные и служебные файлы редакторов и ОС
+*.swp
+*~
+.DS_Store
+Thumbs.db
